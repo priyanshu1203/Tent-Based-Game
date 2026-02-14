@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tent Adeventure</title>
+  <style>
+    body {
+      text-align: center;
+      margin-top: 150px;
+      font-family: Arial, sans-serif;
+    }
+
+    button {
+      padding: 6px 12px;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>🎮Tent Based Adventure Game</h2>
+
+  <p><%= text %></p>
+
+  <% if (!end) { %>
+    <form method="POST" action="/choice">
+      <button type="submit" name="next" value="<%= step %>">
+        Enter
+      </button>
+
+      <button type="submit" name="next" value="999">
+        Leave
+      </button>
+    </form>
+  <% } else { %>
+    <br>
+    <a href="/">Restart</a>
+  <% } %>
+
+</body>
+</html>
